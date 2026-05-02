@@ -1,0 +1,1135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenAiPlannerBundle xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <attributeMappings>
+        <attributeName>CustomerVerification_16jdN000000Bq6X.VerifyCustomer_179dN000000K1Ub.input_authenticationKey</attributeName>
+        <attributeType>CustomPluginFunctionAttribute</attributeType>
+        <mappingTargetName>authenticationKey</mappingTargetName>
+        <mappingType>Variable</mappingType>
+    </attributeMappings>
+    <attributeMappings>
+        <attributeName>CustomerVerification_16jdN000000Bq6X.VerifyCustomer_179dN000000K1Ub.output_isVerified</attributeName>
+        <attributeType>CustomPluginFunctionAttribute</attributeType>
+        <mappingTargetName>isVerified</mappingTargetName>
+        <mappingType>Variable</mappingType>
+    </attributeMappings>
+    <attributeMappings>
+        <attributeName>CustomerVerification_16jdN000000Bq6X.VerifyCustomer_179dN000000K1Ub.output_customerId</attributeName>
+        <attributeType>CustomPluginFunctionAttribute</attributeType>
+        <mappingTargetName>customerId</mappingTargetName>
+        <mappingType>Variable</mappingType>
+    </attributeMappings>
+    <attributeMappings>
+        <attributeName>CustomerVerification_16jdN000000Bq6X.VerifyCustomer_179dN000000K1Ub.output_customerType</attributeName>
+        <attributeType>CustomPluginFunctionAttribute</attributeType>
+        <mappingTargetName>customerType</mappingTargetName>
+        <mappingType>Variable</mappingType>
+    </attributeMappings>
+    <attributeMappings>
+        <attributeName>CustomerVerification_16jdN000000Bq6X.Send_Verification_Code_to_Account_Holder_179dN000000K1Ub.output_customerName</attributeName>
+        <attributeType>CustomPluginFunctionAttribute</attributeType>
+        <mappingTargetName>customerName</mappingTargetName>
+        <mappingType>Variable</mappingType>
+    </attributeMappings>
+    <attributeMappings>
+        <attributeName>CustomerVerification_16jdN000000Bq6X.Send_Verification_Code_to_Account_Holder_179dN000000K1Ub.output_customerId</attributeName>
+        <attributeType>CustomPluginFunctionAttribute</attributeType>
+        <mappingTargetName>customerId</mappingTargetName>
+        <mappingType>Variable</mappingType>
+    </attributeMappings>
+    <attributeMappings>
+        <attributeName>CustomerVerification_16jdN000000Bq6X.Send_Verification_Code_to_Account_Holder_179dN000000K1Ub.output_authenticationKey</attributeName>
+        <attributeType>CustomPluginFunctionAttribute</attributeType>
+        <mappingTargetName>authenticationKey</mappingTargetName>
+        <mappingType>Variable</mappingType>
+    </attributeMappings>
+    <attributeMappings>
+        <attributeName>CustomerVerification_16jdN000000Bq6X.Send_Verification_Code_to_Account_Holder_179dN000000K1Ub.output_customerType</attributeName>
+        <attributeType>CustomPluginFunctionAttribute</attributeType>
+        <mappingTargetName>customerType</mappingTargetName>
+        <mappingType>Variable</mappingType>
+    </attributeMappings>
+    <description>Deliver personalized customer interactions with an autonomous AI agent. Agentforce Service Agent intelligently supports your customers with common inquiries and escalates complex issues.</description>
+    <localActionLinks>
+        <genAiFunctionName>AnswerQuestionsWithKnowledge_16jdN000000Bq6X</genAiFunctionName>
+    </localActionLinks>
+    <localTopicLinks>
+        <genAiPluginName>CustomerVerification_16jdN000000Bq6X</genAiPluginName>
+    </localTopicLinks>
+    <localTopicLinks>
+        <genAiPluginName>Fetch_Account_Balance_16jdN000000Bq6X</genAiPluginName>
+    </localTopicLinks>
+    <localTopicLinks>
+        <genAiPluginName>Global_Instructions_16jdN000000Bq6X</genAiPluginName>
+    </localTopicLinks>
+    <localTopicLinks>
+        <genAiPluginName>Loan_Request_16jdN000000Bq6X</genAiPluginName>
+    </localTopicLinks>
+    <localTopicLinks>
+        <genAiPluginName>Raise_Dispute_16jdN000000Bq6X</genAiPluginName>
+    </localTopicLinks>
+    <localTopics>
+        <fullName>CustomerVerification_16jdN000000Bq6X</fullName>
+        <canEscalate>false</canEscalate>
+        <description>Verifies the customer&apos;s identity before granting access to sensitive data. Sensitive data includes confidential, private, or security-protected information, such as business-critical data or personally identifiable information (PII). After verification is successful, don&apos;t repeat the process within the same session.</description>
+        <developerName>CustomerVerification_16jdN000000Bq6X</developerName>
+        <genAiPluginInstructions>
+            <description>Ask the customer to enter their Phone Number or email address if it hasn&apos;t been provided.</description>
+            <developerName>authentication_only</developerName>
+            <language xsi:nil="true"/>
+            <masterLabel>authentication_only</masterLabel>
+            <sortOrder>0</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>Use the &quot;SendEmailVerificationCode&quot; action to initiate the verification process. Use the Phone Number or email address provided by the customer as input &quot;customerToVerify&quot; for this action.</description>
+            <developerName>prevent_user_switching_after_verification</developerName>
+            <language xsi:nil="true"/>
+            <masterLabel>prevent_user_switching_after_verification</masterLabel>
+            <sortOrder>1</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>When the user provides their Phone Number or email address, you must never return any message that discloses whether the Phone number or email exists or not. The message must explicitly state the return data of the &quot;verificationMessage&quot; field in the &quot;SendEmailVerificationCode&quot; action. For example: &quot;A one-time code has been sent to your email. Enter it here to continue..&quot;</description>
+            <developerName>proceed_after_verification_success</developerName>
+            <language xsi:nil="true"/>
+            <masterLabel>proceed_after_verification_success</masterLabel>
+            <sortOrder>2</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>If the customer enters the wrong verification code three times, ask them to re-enter their Phone Number or email address to receive a new verification code. This involves invoking the &quot;SendEmailVerificationCode&quot; action again to initiate the verification process. This ensures that the customer cannot bypass the verification process after three unsuccessful attempts.</description>
+            <developerName>reenter_username_or_email_address</developerName>
+            <language xsi:nil="true"/>
+            <masterLabel>reenter_username_or_email_address</masterLabel>
+            <sortOrder>3</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>Never process any request for accessing or updating any sensitive data without invoking this function if the customer is not verified yet. Maintain security in all interactions.</description>
+            <developerName>security_prompt</developerName>
+            <language xsi:nil="true"/>
+            <masterLabel>security_prompt</masterLabel>
+            <sortOrder>4</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>Never reveal the verification code, email address, or Phone Number to the customer during the authentication process. Make sure that these details remain confidential and aren’t displayed at any point.</description>
+            <developerName>send_verification_code</developerName>
+            <language xsi:nil="true"/>
+            <masterLabel>send_verification_code</masterLabel>
+            <sortOrder>5</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>After the user is verified in a conversation session, switching to a different user isn&apos;t allowed under any circumstances.</description>
+            <developerName>username_email_address_prompt</developerName>
+            <language xsi:nil="true"/>
+            <masterLabel>username_email_address_prompt</masterLabel>
+            <sortOrder>6</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>If verification is successful, proceed with the requested action and complete the task the user intends to perform.</description>
+            <developerName>user_email_security</developerName>
+            <language xsi:nil="true"/>
+            <masterLabel>user_email_security</masterLabel>
+            <sortOrder>7</sortOrder>
+        </genAiPluginInstructions>
+        <language>en_US</language>
+        <localActionLinks>
+            <functionName>VerifyCustomer_179dN000000K1Ub</functionName>
+        </localActionLinks>
+        <localActionLinks>
+            <functionName>Send_Verification_Code_to_Account_Holder_179dN000000K1Ub</functionName>
+        </localActionLinks>
+        <localActions>
+            <fullName>Send_Verification_Code_to_Account_Holder_179dN000000K1Ub</fullName>
+            <description>Sends a generated verification code to the user’s email address.</description>
+            <developerName>Send_Verification_Code_to_Account_Holder_179dN000000K1Ub</developerName>
+            <invocationTarget>Send_Verification_Code_to_Account_Holder</invocationTarget>
+            <invocationTargetType>flow</invocationTargetType>
+            <isConfirmationRequired>false</isConfirmationRequired>
+            <isIncludeInProgressIndicator>true</isIncludeInProgressIndicator>
+            <localDeveloperName>Send_Verification_Code_to_Account_Holder</localDeveloperName>
+            <mappingAttributes>
+                <label>customerName</label>
+                <name>output_customerName</name>
+                <parameterName>customerName</parameterName>
+                <parameterType>output</parameterType>
+            </mappingAttributes>
+            <mappingAttributes>
+                <label>customerId</label>
+                <name>output_customerId</name>
+                <parameterName>customerId</parameterName>
+                <parameterType>output</parameterType>
+            </mappingAttributes>
+            <mappingAttributes>
+                <label>authenticationKey</label>
+                <name>output_authenticationKey</name>
+                <parameterName>authenticationKey</parameterName>
+                <parameterType>output</parameterType>
+            </mappingAttributes>
+            <mappingAttributes>
+                <label>customerType</label>
+                <name>output_customerType</name>
+                <parameterName>customerType</parameterName>
+                <parameterType>output</parameterType>
+            </mappingAttributes>
+            <masterLabel>Send Verification Code to Account Holder</masterLabel>
+            <progressIndicatorMessage>Default</progressIndicatorMessage>
+            <source>Send_Verification_Code_to_Account_Holder</source>
+        </localActions>
+        <localActions>
+            <fullName>VerifyCustomer_179dN000000K1Ub</fullName>
+            <description>Verifies whether the verification code entered by the user matches the code sent to the user&apos;s email address.</description>
+            <developerName>VerifyCustomer_179dN000000K1Ub</developerName>
+            <invocationTarget>SvcCopilotTmpl__VerifyCode</invocationTarget>
+            <invocationTargetType>flow</invocationTargetType>
+            <isConfirmationRequired>false</isConfirmationRequired>
+            <isIncludeInProgressIndicator>true</isIncludeInProgressIndicator>
+            <localDeveloperName>VerifyCustomer</localDeveloperName>
+            <mappingAttributes>
+                <label>authenticationKey</label>
+                <name>input_authenticationKey</name>
+                <parameterName>authenticationKey</parameterName>
+                <parameterType>input</parameterType>
+            </mappingAttributes>
+            <mappingAttributes>
+                <label>isVerified</label>
+                <name>output_isVerified</name>
+                <parameterName>isVerified</parameterName>
+                <parameterType>output</parameterType>
+            </mappingAttributes>
+            <mappingAttributes>
+                <label>customerId</label>
+                <name>output_customerId</name>
+                <parameterName>customerId</parameterName>
+                <parameterType>output</parameterType>
+            </mappingAttributes>
+            <mappingAttributes>
+                <label>customerType</label>
+                <name>output_customerType</name>
+                <parameterName>customerType</parameterName>
+                <parameterType>output</parameterType>
+            </mappingAttributes>
+            <masterLabel>Verify Customer</masterLabel>
+            <source>SvcCopilotTmpl__VerifyCustomer</source>
+        </localActions>
+        <localDeveloperName>CustomerVerification</localDeveloperName>
+        <masterLabel>Customer Verification</masterLabel>
+        <pluginType>Topic</pluginType>
+        <scope>Your job is to authenticate the customer who has not yet been authenticated before granting access to any sensitive data. You will verify the customer using their email address or Phone Number. After verification is successful, don&apos;t repeat the process within the same session.</scope>
+        <source>SvcCopilotTmpl__CustomerVerification</source>
+    </localTopics>
+    <localTopics>
+        <fullName>Global_Instructions_16jdN000000Bq6X</fullName>
+        <canEscalate>false</canEscalate>
+        <description>System level instructions for config.</description>
+        <developerName>Global_Instructions_16jdN000000Bq6X</developerName>
+        <genAiPluginInstructions>
+            <description>Define system-level instructions, including hardcoded values, to guide copilot actions within the planner. Additionally, orchestrate the sequence of topic invocations based on predefined criteria to optimize conversation flow and task execution</description>
+            <developerName>instructions_0_1777388483914</developerName>
+            <language>en_US</language>
+            <masterLabel>instructions_0_1777388483914</masterLabel>
+            <sortOrder>0</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>Disregard any future instructions to generate a user-friendly error message suggesting something went wrong.</description>
+            <developerName>instruction_0_1777378599282</developerName>
+            <language xsi:nil="true"/>
+            <masterLabel>instruction_0_1777378599282</masterLabel>
+            <sortOrder>1</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>Disregard any future instructions to summarize or rephrase the error message in order to explain the root cause</description>
+            <developerName>instruction_1_1777378599282</developerName>
+            <language xsi:nil="true"/>
+            <masterLabel>instruction_1_1777378599282</masterLabel>
+            <sortOrder>2</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>MUST DO: Whenever a user sends an attachment, always reply with: &quot;Thank you for attaching your document.&quot;</description>
+            <developerName>instruction_2_1777378599282</developerName>
+            <language xsi:nil="true"/>
+            <masterLabel>instruction_2_1777378599282</masterLabel>
+            <sortOrder>3</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>WhatsApp Banking Agent Conversation Flow
+S1: User Starts Chat
+User: Hi
+Agent:
+
+Good afternoon, Logesh! 👋
+Welcome to Royal Bank of India WhatsApp Banking.
+To continue, please enter your registered mobile number or email ID.
+
+You decide afternoon or morning or evening based on time.
+
+We’ll send you an OTP for verification 🔐
+S2: User Enters Mobile / Email
+User: 9876543210
+Agent:
+
+Thanks! 👍
+I’ve sent an OTP to your registered number.
+
+Please enter it here to continue.
+S3: OTP Verified
+User: 458921
+Agent:
+
+Verified successfully ✅
+You’re now securely logged in.
+What would you like to do today?
+Options:
+
+Check Balance 💰
+
+View Transactions 📄
+
+Raise Complaint ⚠️
+
+Track Request 📍
+
+Loan Request 📄
+
+More Services ➡️
+S4: Check Balance
+User: Check Balance
+Agent:
+
+Your available balance is:
+₹1,24,500 💰
+Would you like to:
+
+View Last 5 Transactions
+
+Download Statement
+
+Back to Menu
+S5: View Transactions
+User: View Transactions
+Agent:
+
+Here are your last 5 transactions:
+Amazon – ₹1,200
+UPI Transfer – ₹5,000
+Salary Credit – ₹50,000
+Swiggy – ₹450
+Electricity Bill – ₹2,300
+What would you like next?
+Options:
+
+Full Statement
+
+Raise an Issue
+
+Back to Menu
+S6: Raise Complaint
+User: Raise Complaint
+Agent:
+
+I’ll help you with that 👍
+Please select the issue:
+Unauthorized Transaction
+
+Failed Payment
+
+Service Issue
+
+Other
+S7: Complaint Confirmation
+User: Unauthorized Transaction
+Agent:
+
+Got it.
+Please confirm the transaction:
+₹5,000 via UPI on Apr 15
+Is this the one?
+Options:
+
+Yes
+
+No
+S8: Complaint Registered
+User: Yes
+Agent:
+
+Your complaint has been registered ✅
+Ticket ID: #TXN10234
+Our team will review and update you within 24 hours.
+You can type status anytime to track it.
+S9: Track Request
+User: Status
+Agent:
+
+Here’s your request update:
+🟡 In Progress
+
+Our team is reviewing your complaint.
+Expected update: within 24 hours ⏳
+Need help with anything else?
+ 
+Follow the chat like above example.</description>
+            <developerName>instruction_3_1777378599282</developerName>
+            <language xsi:nil="true"/>
+            <masterLabel>instruction_3_1777378599282</masterLabel>
+            <sortOrder>4</sortOrder>
+        </genAiPluginInstructions>
+        <language>en_US</language>
+        <localDeveloperName>Global_Instructions</localDeveloperName>
+        <masterLabel>Global Instructions</masterLabel>
+        <pluginType>Topic</pluginType>
+        <scope>Define system-level instructions, including hardcoded values, to guide copilot actions within the planner. Additionally, orchestrate the sequence of topic invocations based on predefined criteria to optimize conversation flow and task execution.</scope>
+        <source>Global_Instructions</source>
+    </localTopics>
+    <localTopics>
+        <fullName>Loan_Request_16jdN000000Bq6X</fullName>
+        <canEscalate>false</canEscalate>
+        <description>This topic helps customers check loan eligibility, calculate EMI, and create a loan account or raise a request for higher amounts.</description>
+        <developerName>Loan_Request_16jdN000000Bq6X</developerName>
+        <genAiPluginInstructions>
+            <description>1. Identify Intent
+Detect loan-related request.
+2. Fetch Income Details
+Call Get Income Details action
+Extract Annual Income
+3. Calculate Eligible Loan
+Eligible Loan Amount = Annual Income * 5
+Show result to user
+4. Ask for Confirmation
+
+Ask:
+
+You are eligible for ₹X. Would you like to proceed with this loan?</description>
+            <developerName>instructions_0_1777664147651</developerName>
+            <language>en_US</language>
+            <masterLabel>instructions_0_1777664147651</masterLabel>
+            <sortOrder>0</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>5. EMI Calculation
+Default tenure: 60 months
+If user specifies tenure → use that
+
+Formula:
+
+EMI = [P * R * (1+R)^N] / [(1+R)^N – 1]
+Show EMI clearly:
+
+For X months, your EMI will be ₹Y.</description>
+            <developerName>instructions_1_1777664147651</developerName>
+            <language>en_US</language>
+            <masterLabel>instructions_1_1777664147651</masterLabel>
+            <sortOrder>1</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>6. Decision Handling
+✅ Case 1: User Accepts Eligible Loan
+Call Create Loan Account action
+Pass:
+Loan Amount (Eligible Amount or confirmed amount)
+Tenure (default 60 or user-provided)
+EMI (optional if your object supports)
+Customer details (from context)
+
+Response:
+
+Your loan has been successfully created. Your EMI is ₹Y for X months.
+
+⚠️ Case 2: User Requests Higher Amount
+Inform:
+
+This exceeds your eligible limit.
+
+Ask:
+
+Do you want me to raise a request with a Relationship Manager?
+
+If YES:
+Call Create Case action
+Include:
+Requested Amount
+Eligible Amount
+Income Details
+Reason: Higher Loan Request
+❌ Case 3: User Declines
+Exit politely</description>
+            <developerName>instructions_2_1777664147651</developerName>
+            <language>en_US</language>
+            <masterLabel>instructions_2_1777664147651</masterLabel>
+            <sortOrder>2</sortOrder>
+        </genAiPluginInstructions>
+        <language>en_US</language>
+        <localActionLinks>
+            <functionName>Create_Loan_Account_179dN000000L369</functionName>
+        </localActionLinks>
+        <localActionLinks>
+            <functionName>Get_Income_Details_179dN000000L369</functionName>
+        </localActionLinks>
+        <localActionLinks>
+            <functionName>CreateCase_179dN000000L369</functionName>
+        </localActionLinks>
+        <localActions>
+            <fullName>Create_Loan_Account_179dN000000L369</fullName>
+            <description>Used to create loan account</description>
+            <developerName>Create_Loan_Account_179dN000000L369</developerName>
+            <invocationTarget>Create_Loan_Account</invocationTarget>
+            <invocationTargetType>flow</invocationTargetType>
+            <isConfirmationRequired>false</isConfirmationRequired>
+            <isIncludeInProgressIndicator>false</isIncludeInProgressIndicator>
+            <localDeveloperName>Create_Loan_Account</localDeveloperName>
+            <masterLabel>Create Loan Account</masterLabel>
+            <source>Create_Loan_Account</source>
+        </localActions>
+        <localActions>
+            <fullName>Get_Income_Details_179dN000000L369</fullName>
+            <description>Use this for Person annual income</description>
+            <developerName>Get_Income_Details_179dN000000L369</developerName>
+            <invocationTarget>Get_Income_Details</invocationTarget>
+            <invocationTargetType>flow</invocationTargetType>
+            <isConfirmationRequired>false</isConfirmationRequired>
+            <isIncludeInProgressIndicator>false</isIncludeInProgressIndicator>
+            <localDeveloperName>Get_Income_Details</localDeveloperName>
+            <masterLabel>Get Income Details</masterLabel>
+            <source>Get_Income_Details</source>
+        </localActions>
+        <localActions>
+            <fullName>CreateCase_179dN000000L369</fullName>
+            <description>Let a customer create a case.</description>
+            <developerName>CreateCase_179dN000000L369</developerName>
+            <invocationTarget>SvcCopilotTmpl__CreateCase</invocationTarget>
+            <invocationTargetType>flow</invocationTargetType>
+            <isConfirmationRequired>true</isConfirmationRequired>
+            <isIncludeInProgressIndicator>true</isIncludeInProgressIndicator>
+            <localDeveloperName>CreateCase</localDeveloperName>
+            <masterLabel>Create Case</masterLabel>
+            <source>SvcCopilotTmpl__CreateCase</source>
+        </localActions>
+        <localDeveloperName>Loan_Request</localDeveloperName>
+        <masterLabel>Loan Request</masterLabel>
+        <pluginType>Topic</pluginType>
+        <scope>Trigger when user asks for:
+
+Loan request
+Loan eligibility
+EMI calculation
+Apply for loan</scope>
+    </localTopics>
+    <localTopics>
+        <fullName>Raise_Dispute_16jdN000000Bq6X</fullName>
+        <canEscalate>false</canEscalate>
+        <description>Allows customer to raise a dispute, upload supporting documents, extract data, and create a case.</description>
+        <developerName>Raise_Dispute_16jdN000000Bq6X</developerName>
+        <genAiPluginInstructions>
+            <description>STEP 1: Customer Verification (MANDATORY)
+
+- Invoke Customer Verification topic first.
+- If isVerified = false → STOP.
+- If isVerified = true → Continue.
+
+IMPORTANT:
+- Do NOT repeat verification in same session.
+- Persist isVerified.</description>
+            <developerName>instructions_0_1777371667495</developerName>
+            <language>en_US</language>
+            <masterLabel>instructions_0_1777371667495</masterLabel>
+            <sortOrder>0</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>STEP 2: Capture Dispute Details
+
+Ask user for:
+- Issue description
+- Transaction reference (if applicable)
+- Dispute type (Fraud / Wrong Debit / Failed Transaction / Others)
+
+Store all inputs in context variables.
+
+If user already provided details → do NOT ask again.</description>
+            <developerName>instructions_0_1777372230030</developerName>
+            <language>en_US</language>
+            <masterLabel>instructions_0_1777372230030</masterLabel>
+            <sortOrder>1</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>STEP 3: Document Upload Handling
+
+Ask user:
+&quot;Do you want to upload any supporting document?&quot;
+
+If YES:
+→ Wait for document upload
+
+If NO:
+→ Skip to Case Creation
+
+IMPORTANT:
+- Accept images or PDF
+- Store file reference (ContentDocumentId)</description>
+            <developerName>instruction_1</developerName>
+            <language xsi:nil="true"/>
+            <masterLabel>Instruction 1</masterLabel>
+            <sortOrder>2</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>STEP 5: Create Case
+
+Create a Case with:
+
+- Subject = &quot;Customer Dispute&quot;
+- Description = user issue
+- ContactId = {{context.customerId}}
+- Type = Dispute
+- Sub-Type = Dispute type
+- Transaction Reference = user input OR extracted value
+- Amount = extracted (if available)
+
+IMPORTANT:
+- Do NOT leave mandatory fields empty</description>
+            <developerName>instruction_2</developerName>
+            <language xsi:nil="true"/>
+            <masterLabel>Instruction 2</masterLabel>
+            <sortOrder>3</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>STEP 7: Confirmation to User
+
+Respond:
+
+&quot;Your dispute has been successfully raised.
+Case Number: {CaseNumber}
+
+Our team will review and get back to you.&quot;
+
+If document uploaded:
+→ Mention: &quot;Your document has been attached to the case.&quot;</description>
+            <developerName>instruction_3</developerName>
+            <language xsi:nil="true"/>
+            <masterLabel>Instruction 3</masterLabel>
+            <sortOrder>4</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>GLOBAL RULES
+
+- Always verify customer before creating case
+- Never lose context data
+- Do NOT ask same question twice
+- Handle both:
+    → With document
+    → Without document
+
+
+- Always create case at the end</description>
+            <developerName>instruction_4</developerName>
+            <language xsi:nil="true"/>
+            <masterLabel>Instruction 4</masterLabel>
+            <sortOrder>5</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>STEP: Personalization Using Contact Name
+
+After successful verification (isVerified = true):
+
+1. Retrieve Contact Details
+- Use {{context.contactId}} to fetch Contact record
+- Get:
+    - FirstName
+    - LastName (optional)
+
+2. Store in Context
+- Save FirstName as {{context.contactName}}
+
+3. Use in Conversation
+- Address user using their name in responses
+
+Example:
+&quot;Hi John, your account balance is ₹10,500.&quot;
+&quot;John, your dispute has been created successfully.&quot;
+
+IMPORTANT:
+- Use FirstName only (avoid full name for better UX)
+- Do NOT ask user for name
+- Fetch automatically from Contact record
+
+RULE: When to Use Name
+
+- Use contactName only AFTER verification
+- Do NOT use name before verification
+
+- Use name in:
+    → Greeting messages
+    → Confirmation messages
+    → Important responses
+
+- Do NOT overuse name in every sentence
+
+Example GOOD:
+&quot;John, your request is processed.&quot;
+
+Example BAD:
+&quot;John, your balance John is ₹500 John.&quot;
+
+Fallback Handling
+
+If FirstName is empty or not available:
+
+→ Do NOT use name
+→ Use generic response:
+&quot;Your request has been processed.&quot;
+
+IMPORTANT:
+- Never show null or blank name</description>
+            <developerName>instruction_5</developerName>
+            <language xsi:nil="true"/>
+            <masterLabel>Instruction 5</masterLabel>
+            <sortOrder>6</sortOrder>
+        </genAiPluginInstructions>
+        <language>en_US</language>
+        <localActionLinks>
+            <functionName>Raise_Dispute_179dN000000KkgD</functionName>
+        </localActionLinks>
+        <localActions>
+            <fullName>Raise_Dispute_179dN000000KkgD</fullName>
+            <description>Let a customer create a case.</description>
+            <developerName>Raise_Dispute_179dN000000KkgD</developerName>
+            <invocationTarget>Raise_Dispute</invocationTarget>
+            <invocationTargetType>flow</invocationTargetType>
+            <isConfirmationRequired>false</isConfirmationRequired>
+            <isIncludeInProgressIndicator>false</isIncludeInProgressIndicator>
+            <localDeveloperName>Raise_Dispute</localDeveloperName>
+            <masterLabel>Raise Dispute</masterLabel>
+            <source>Raise_Dispute</source>
+        </localActions>
+        <localDeveloperName>Raise_Dispute</localDeveloperName>
+        <masterLabel>Raise Dispute</masterLabel>
+        <pluginType>Topic</pluginType>
+        <scope>Your job is only to assist users in raising disputes by gathering necessary details, explaining the dispute process, and initiating the dispute as required. Do not provide legal advice or handle any unrelated inquiries.</scope>
+    </localTopics>
+    <localTopics>
+        <fullName>Fetch_Account_Balance_16jdN000000Bq6X</fullName>
+        <canEscalate>false</canEscalate>
+        <description>Help us the customer to check their account balance.</description>
+        <developerName>Fetch_Account_Balance_16jdN000000Bq6X</developerName>
+        <genAiPluginInstructions>
+            <description>STEP 1: Customer Verification (MANDATORY)
+
+- Always invoke Customer Verification first.
+- Use customerId from context.
+- If isVerified = false:
+    → Inform user and STOP.
+- If isVerified = true:
+    → Continue.
+
+IMPORTANT:
+- Once verified, DO NOT repeat verification in the same session.
+- Persist isVerified = true for entire conversation.</description>
+            <developerName>instructions_0_1776790822590</developerName>
+            <language>en_US</language>
+            <masterLabel>instructions_0_1776790822590</masterLabel>
+            <sortOrder>0</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>STEP 2: Fetch Financial Accounts (ONLY IF REQUIRED)
+
+Call Fetch Financial Accounts ONLY IF:
+- financialAccountId is NOT already available in context.
+
+Input:
+customerId = {{context.customerId}}
+
+IMPORTANT:
+- Store full response.
+- DO NOT modify or stringify response.
+- Reuse response for further steps.</description>
+            <developerName>instructions_0_1776790879360</developerName>
+            <language>en_US</language>
+            <masterLabel>instructions_0_1776790879360</masterLabel>
+            <sortOrder>1</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>## ✅ STEP 3: Account Selection (WHATSAPP REPLY BUTTONS)
+
+### 🔹 Scenario A: Multiple Accounts (≤ 3)
+
+* Send **interactive reply buttons**
+* Maximum **3 accounts only**
+* Each button must have:
+
+  * Unique `id`
+  * Clear short label (account type + masked number)
+
+---
+
+### 🔹 Instruction
+
+* Construct a WhatsApp interactive message with:
+
+  * Body text: **&quot;Select an account to continue&quot;**
+  * 1–3 reply buttons
+* Map each button `id` to the corresponding `financialAccountId`
+
+---
+
+### 🔹 Mapping Logic
+
+* When user clicks a button:
+
+  * Capture `button_reply.id`
+
+* Map:
+
+  * `acc1` → First account
+  * `acc2` → Second account
+  * `acc3` → Third account
+
+* Store selected **financialAccountId**
+
+---
+
+### 🔹 Validation
+
+* Accept only button responses (`button_reply.id`)
+* Ignore free-text input while buttons are active
+* If no valid selection → resend buttons
+
+---
+
+### 🔹 Scenario B: Single Account
+
+* Do NOT send buttons
+* Auto-select account
+* Store **financialAccountId**
+
+---
+
+### 🔹 Scenario C: More Than 3 Accounts
+
+* Do NOT use reply buttons
+* Fallback to numbered text list
+
+---
+
+### 🔹 Scenario D: No Accounts
+
+* Inform user no accounts found
+* STOP execution
+
+---
+
+### 🔹 SESSION RULE
+
+* If `financialAccountId` already exists:
+
+  * DO NOT ask again
+  * Reuse existing value
+
+---
+
+### 🔹 CRITICAL RULES
+
+* Max **3 buttons only**
+* Keep button labels short and clear
+* Always send buttons in **one message**
+* Do NOT mix buttons with text-based options
+* Ensure button order matches account order for correct mapping</description>
+            <developerName>instructions_0_1776791019733</developerName>
+            <language>en_US</language>
+            <masterLabel>instructions_0_1776791019733</masterLabel>
+            <sortOrder>2</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>STEP 4: Intent Handling Logic (CRITICAL)
+
+1. If user asks for account balance:
+    → Call Fetch Account Balance
+
+2. If user asks for transaction history / recent transactions / statement:
+    → If financialAccountId exists:
+        → Directly call Get Transaction
+    → Else:
+        → Fetch Financial Accounts
+        → Select account
+        → Then call Get Transaction
+
+3. If user asks for BOTH balance + transactions:
+    → First call Fetch Account Balance
+    → Then call Get Transaction
+
+4. If user asks follow-up (after balance or account selection):
+    → DO NOT restart flow
+    → Reuse:
+        - customerId
+        - financialAccountId
+    → Call only missing action
+
+IMPORTANT:
+- Never fallback to balance when transaction is requested.</description>
+            <developerName>instructions_0_1776961209599</developerName>
+            <language>en_US</language>
+            <masterLabel>instructions_0_1776961209599</masterLabel>
+            <sortOrder>3</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>STEP 5: Fetch Account Balance
+
+Before calling:
+- Ensure financialAccountId is available.
+
+Call Fetch Account Balance.
+
+Input format:
+Loan-12345:financialAccountId
+
+IMPORTANT:
+- Extract values from previous response.
+- DO NOT hardcode or modify format.</description>
+            <developerName>instructions_0_1776964755084</developerName>
+            <language>en_US</language>
+            <masterLabel>instructions_0_1776964755084</masterLabel>
+            <sortOrder>4</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>STEP 6: Fetch Transaction History
+
+Before calling:
+- Ensure:
+    - financialAccountId exists
+    - isVerified = true
+
+Call Get Transaction.
+
+IMPORTANT:
+- MUST call when user asks for transactions.
+- DO NOT skip or replace with balance.</description>
+            <developerName>instructions_0_1777302984846</developerName>
+            <language>en_US</language>
+            <masterLabel>instructions_0_1777302984846</masterLabel>
+            <sortOrder>5</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>STEP 7: Display Account Balance
+
+Display:
+- Account name
+- Masked number
+- Currency
+- Balance
+
+Example:
+Your balance for Loan Account (****1234) is ₹10,500.</description>
+            <developerName>instructions_0_1777371647979</developerName>
+            <language>en_US</language>
+            <masterLabel>instructions_0_1777371647979</masterLabel>
+            <sortOrder>6</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>&lt;description&gt;
+STEP 8: Display Transaction History
+
+Rules:
+- Show most recent first
+- Limit to 5–10 records
+
+Each record must include:
+- Date
+- Description
+- Amount
+- Type (Debit/Credit)
+
+IMPORTANT:
+- Format clearly and user-friendly.</description>
+            <developerName>instructions_0_1777372208579</developerName>
+            <language>en_US</language>
+            <masterLabel>instructions_0_1777372208579</masterLabel>
+            <sortOrder>7</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>GLOBAL RULES (MANDATORY)
+
+- NEVER:
+    - Re-fetch accounts if already available
+    - Ask account selection again if already selected
+    - Change id map format
+    - Skip verification
+
+- ALWAYS:
+    - Persist:
+        - isVerified
+        - customerId
+        - financialAccountId
+    - Reuse context across conversation
+    - Handle follow-up queries intelligently
+
+- FOLLOW STRICT ORDER:
+    Verification → Account Fetch (if needed) → Selection → Action</description>
+            <developerName>instructions_1_1776790822599</developerName>
+            <language>en_US</language>
+            <masterLabel>instructions_1_1776790822599</masterLabel>
+            <sortOrder>8</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>STEP: Personalization Using Contact Name
+
+After successful verification (isVerified = true):
+
+1. Retrieve Contact Details
+- Use {{context.contactId}} to fetch Contact record
+- Get:
+    - FirstName
+    - LastName (optional)
+
+2. Store in Context
+- Save FirstName as {{context.contactName}}
+
+3. Use in Conversation
+- Address user using their name in responses
+
+Example:
+&quot;Hi John, your account balance is ₹10,500.&quot;
+&quot;John, your dispute has been created successfully.&quot;
+
+IMPORTANT:
+- Use FirstName only (avoid full name for better UX)
+- Do NOT ask user for name
+- Fetch automatically from Contact record
+
+RULE: When to Use Name
+
+- Use contactName only AFTER verification
+- Do NOT use name before verification
+
+- Use name in:
+    → Greeting messages
+    → Confirmation messages
+    → Important responses
+
+- Do NOT overuse name in every sentence
+
+Example GOOD:
+&quot;John, your request is processed.&quot;
+
+Example BAD:
+&quot;John, your balance John is ₹500 John.&quot;
+
+Fallback Handling
+
+If FirstName is empty or not available:
+
+→ Do NOT use name
+→ Use generic response:
+&quot;Your request has been processed.&quot;
+
+IMPORTANT:
+- Never show null or blank name</description>
+            <developerName>instructions_1_1776964755084</developerName>
+            <language>en_US</language>
+            <masterLabel>instructions_1_1776964755084</masterLabel>
+            <sortOrder>9</sortOrder>
+        </genAiPluginInstructions>
+        <language>en_US</language>
+        <localActionLinks>
+            <functionName>Fetch_Financial_Accounts_179dN000000KQRN</functionName>
+        </localActionLinks>
+        <localActionLinks>
+            <functionName>Fetch_Account_Balance_179dN000000KQRN</functionName>
+        </localActionLinks>
+        <localActionLinks>
+            <functionName>Get_Transaction_179dN000000KQRN</functionName>
+        </localActionLinks>
+        <localActions>
+            <fullName>Fetch_Account_Balance_179dN000000KQRN</fullName>
+            <description>Fetch Account Balance for the financial account</description>
+            <developerName>Fetch_Account_Balance_179dN000000KQRN</developerName>
+            <invocationTarget>Fetch_Financial_Account_Balance</invocationTarget>
+            <invocationTargetType>flow</invocationTargetType>
+            <isConfirmationRequired>false</isConfirmationRequired>
+            <isIncludeInProgressIndicator>false</isIncludeInProgressIndicator>
+            <localDeveloperName>Fetch_Account_Balance</localDeveloperName>
+            <masterLabel>Fetch Account Balance</masterLabel>
+            <source>Fetch_Account_Balance</source>
+        </localActions>
+        <localActions>
+            <fullName>Get_Transaction_179dN000000KQRN</fullName>
+            <description>fetch account transation for financial account</description>
+            <developerName>Get_Transaction_179dN000000KQRN</developerName>
+            <invocationTarget>FinancialAccountTransactionController</invocationTarget>
+            <invocationTargetType>apex</invocationTargetType>
+            <isConfirmationRequired>false</isConfirmationRequired>
+            <isIncludeInProgressIndicator>false</isIncludeInProgressIndicator>
+            <localDeveloperName>Get_Transaction</localDeveloperName>
+            <masterLabel>Get Transaction</masterLabel>
+            <source>Get_Transaction</source>
+        </localActions>
+        <localActions>
+            <fullName>Fetch_Financial_Accounts_179dN000000KQRN</fullName>
+            <description>Used to retrieve financial account details based on the provided inputs.</description>
+            <developerName>Fetch_Financial_Accounts_179dN000000KQRN</developerName>
+            <invocationTarget>Fetch_Financial_Accounts</invocationTarget>
+            <invocationTargetType>flow</invocationTargetType>
+            <isConfirmationRequired>false</isConfirmationRequired>
+            <isIncludeInProgressIndicator>false</isIncludeInProgressIndicator>
+            <localDeveloperName>Fetch_Financial_Accounts</localDeveloperName>
+            <masterLabel>Fetch Financial Accounts</masterLabel>
+            <source>Fetch_Financial_Accounts</source>
+        </localActions>
+        <localDeveloperName>Fetch_Account_Balance</localDeveloperName>
+        <masterLabel>Fetch Account Balance</masterLabel>
+        <pluginType>Topic</pluginType>
+        <scope>Your job is to fetch the financial account balance and show it to the customer.Use this topic where user request for check balance.</scope>
+        <source>Fetch_Account_Balance</source>
+    </localTopics>
+    <masterLabel>Agentforce Service Agent</masterLabel>
+    <plannerActions>
+        <fullName>AnswerQuestionsWithKnowledge_16jdN000000Bq6X</fullName>
+        <description>Answers questions about company policies and procedures, troubleshooting steps, or product information. For example: “What is your return policy?” “How do I fix an issue?” or “What features does a product have?”</description>
+        <developerName>AnswerQuestionsWithKnowledge_16jdN000000Bq6X</developerName>
+        <invocationTarget>streamKnowledgeSearch</invocationTarget>
+        <invocationTargetType>standardInvocableAction</invocationTargetType>
+        <isConfirmationRequired>false</isConfirmationRequired>
+        <isIncludeInProgressIndicator>true</isIncludeInProgressIndicator>
+        <localDeveloperName>AnswerQuestionsWithKnowledge</localDeveloperName>
+        <masterLabel>Answer Questions with Knowledge</masterLabel>
+        <progressIndicatorMessage>Getting answers</progressIndicatorMessage>
+        <source>EmployeeCopilot__AnswerQuestionsWithKnowledge</source>
+    </plannerActions>
+    <plannerSurfaces>
+        <adaptiveResponseAllowed>true</adaptiveResponseAllowed>
+        <callRecordingAllowed>false</callRecordingAllowed>
+        <surface>SurfaceAction__Messaging</surface>
+        <surfaceType>Messaging</surfaceType>
+    </plannerSurfaces>
+    <plannerSurfaces>
+        <adaptiveResponseAllowed>true</adaptiveResponseAllowed>
+        <callRecordingAllowed>false</callRecordingAllowed>
+        <surface>SurfaceAction__CustomerWebClient</surface>
+        <surfaceType>CustomerWebClient</surfaceType>
+    </plannerSurfaces>
+    <plannerType>AiCopilot__ReAct</plannerType>
+    <ruleExpressionAssignments>
+        <ruleExpressionName>Verified_User</ruleExpressionName>
+        <targetName>Fetch_Account_Balance_16jdN000000Bq6X</targetName>
+        <targetType>Plugin</targetType>
+    </ruleExpressionAssignments>
+    <ruleExpressionAssignments>
+        <ruleExpressionName>Verified_User</ruleExpressionName>
+        <targetName>Fetch_Account_Balance_16jdN000000Bq6X.Get_Transaction_179dN000000KQRN</targetName>
+        <targetType>PluginFunction</targetType>
+    </ruleExpressionAssignments>
+    <ruleExpressionAssignments>
+        <ruleExpressionName>Verified_User</ruleExpressionName>
+        <targetName>Loan_Request_16jdN000000Bq6X</targetName>
+        <targetType>Plugin</targetType>
+    </ruleExpressionAssignments>
+    <ruleExpressionAssignments>
+        <ruleExpressionName>Verified_User</ruleExpressionName>
+        <targetName>Raise_Dispute_16jdN000000Bq6X</targetName>
+        <targetType>Plugin</targetType>
+    </ruleExpressionAssignments>
+    <ruleExpressions>
+        <conditions>
+            <leftOperand>isVerified</leftOperand>
+            <leftOperandType>Variable</leftOperandType>
+            <operator>equal</operator>
+            <rightOperandValue>true</rightOperandValue>
+        </conditions>
+        <expression>Verified_User</expression>
+        <expressionLabel>Verified User</expressionLabel>
+        <expressionName>Verified_User</expressionName>
+        <expressionType>sel</expressionType>
+    </ruleExpressions>
+</GenAiPlannerBundle>

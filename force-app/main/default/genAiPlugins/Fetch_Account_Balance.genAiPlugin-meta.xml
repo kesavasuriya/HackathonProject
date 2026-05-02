@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenAiPlugin xmlns="http://soap.sforce.com/2006/04/metadata">
+    <canEscalate>false</canEscalate>
+    <description>Help us the customer to check their account balance.</description>
+    <developerName>Fetch_Account_Balance</developerName>
+    <genAiFunctions>
+        <functionName>Fetch_Financial_Account_Balance</functionName>
+    </genAiFunctions>
+    <genAiFunctions>
+        <functionName>Fetch_Financial_Accounts</functionName>
+    </genAiFunctions>
+    <language>en_US</language>
+    <localDeveloperName>Fetch_Account_Balance</localDeveloperName>
+    <masterLabel>Fetch Account Balance</masterLabel>
+    <pluginType>Topic</pluginType>
+    <scope>Your job is to fetch the financial account balance and show it to the customer.Use this topic where user request for check balance.</scope>
+</GenAiPlugin>

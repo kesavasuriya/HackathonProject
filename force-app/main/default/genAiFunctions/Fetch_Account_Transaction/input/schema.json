@@ -1,0 +1,14 @@
+{
+  "required" : [ "financialAccountId" ],
+  "unevaluatedProperties" : false,
+  "properties" : {
+    "financialAccountId" : {
+      "title" : "financialAccountId",
+      "description" : "Use financialaccountId as input for this flow",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : false
+    }
+  },
+  "lightning:type" : "lightning__objectType"
+}

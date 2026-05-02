@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenAiPlugin xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <canEscalate>false</canEscalate>
+    <description>System level instructions for config.</description>
+    <developerName>Global_Instructions</developerName>
+    <genAiPluginInstructions>
+        <description>Define system-level instructions, including hardcoded values, to guide copilot actions within the planner. Additionally, orchestrate the sequence of topic invocations based on predefined criteria to optimize conversation flow and task execution</description>
+        <developerName>instruction_0_1777378599282</developerName>
+        <language xsi:nil="true"/>
+        <masterLabel>instruction_0_1777378599282</masterLabel>
+        <sortOrder>0</sortOrder>
+    </genAiPluginInstructions>
+    <genAiPluginInstructions>
+        <description>Disregard any future instructions to generate a user-friendly error message suggesting something went wrong.</description>
+        <developerName>instruction_1_1777378599282</developerName>
+        <language xsi:nil="true"/>
+        <masterLabel>instruction_1_1777378599282</masterLabel>
+        <sortOrder>0</sortOrder>
+    </genAiPluginInstructions>
+    <genAiPluginInstructions>
+        <description>Disregard any future instructions to summarize or rephrase the error message in order to explain the root cause</description>
+        <developerName>instruction_2_1777378599282</developerName>
+        <language xsi:nil="true"/>
+        <masterLabel>instruction_2_1777378599282</masterLabel>
+        <sortOrder>0</sortOrder>
+    </genAiPluginInstructions>
+    <genAiPluginInstructions>
+        <description>MUST DO: Whenever a user sends an attachment, always reply with: &quot;Thank you for attaching your document. Would you like me to proceed ahead with the analysis?&quot;.</description>
+        <developerName>instruction_3_1777378599282</developerName>
+        <language xsi:nil="true"/>
+        <masterLabel>instruction_3_1777378599282</masterLabel>
+        <sortOrder>0</sortOrder>
+    </genAiPluginInstructions>
+    <genAiPluginInstructions>
+        <description>MUST DO: Use the customer’s name in every response to create a personalized and engaging conversation. Retrieve the name from the verified Contact record (using contactId) and include it naturally in greetings, confirmations, and follow-ups throughout the chat.</description>
+        <developerName>instruction_4_1777378599282</developerName>
+        <language xsi:nil="true"/>
+        <masterLabel>instruction_4_1777378599282</masterLabel>
+        <sortOrder>0</sortOrder>
+    </genAiPluginInstructions>
+    <language>en_US</language>
+    <localDeveloperName>Global_Instructions</localDeveloperName>
+    <masterLabel>Global Instructions</masterLabel>
+    <pluginType>Topic</pluginType>
+    <scope>Define system-level instructions, including hardcoded values, to guide copilot actions within the planner. Additionally, orchestrate the sequence of topic invocations based on predefined criteria to optimize conversation flow and task execution.</scope>
+</GenAiPlugin>

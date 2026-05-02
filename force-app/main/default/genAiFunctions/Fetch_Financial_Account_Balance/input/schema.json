@@ -1,0 +1,17 @@
+{
+  "required" : [ "financialAccount" ],
+  "unevaluatedProperties" : false,
+  "properties" : {
+    "financialAccount" : {
+      "title" : "financialAccount",
+      "description" : "The ID of the financial account which to retrieve financialaccountbalance.",
+      "lightning:type" : "lightning__recordInfoType",
+      "lightning:sObjectInfo" : {
+        "apiName" : "FinancialAccount"
+      },
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : false
+    }
+  },
+  "lightning:type" : "lightning__objectType"
+}

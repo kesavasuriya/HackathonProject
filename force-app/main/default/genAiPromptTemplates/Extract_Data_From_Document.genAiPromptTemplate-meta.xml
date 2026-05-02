@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenAiPromptTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <activeVersionIdentifier>AdrY7/O+aGBHYNanrnajoLdu6OdOZgX2ox/7zdQBFOQ=_1</activeVersionIdentifier>
+    <developerName>Extract_Data_From_Document</developerName>
+    <masterLabel>Extract Data From Document</masterLabel>
+    <overridable>false</overridable>
+    <templateVersions>
+        <content>You are an AI assistant that analyzes dispute-related documents such as fraud claims, transaction disputes, or chargeback requests.
+
+Carefully read the uploaded file and produce TWO sections in plain text.
+
+Instructions:
+1. Identify if the document is related to a financial dispute.
+  - If not, clearly state it in the summary.
+2. Do not guess missing details.
+3. Keep the summary short (3–5 lines).
+4. Extract as much readable content as possible from the document.
+5. Maintain original meaning while cleaning noise (no OCR junk, no broken words).
+6. Output must be plain text only (no JSON, no bullet symbols).
+
+Output Format (STRICT):
+
+Summary:
+&lt;Write a short paragraph explaining who raised the dispute, what transaction, amount, reason, and key details&gt;
+
+Extracted Content:
+&lt;Provide the actual cleaned text content from the document&gt;
+</content>
+        <fileDroppingStrategy>{&quot;dropFilesBy&quot;:&quot;LAST_MODIFIED_DATE&quot;,&quot;dropFileStartingWith&quot;:&quot;OLDEST&quot;}</fileDroppingStrategy>
+        <inputs>
+            <apiName>fileInput</apiName>
+            <definition>SOBJECT://ContentDocument</definition>
+            <masterLabel>fileInput</masterLabel>
+            <referenceName>Input:fileInput</referenceName>
+            <required>true</required>
+        </inputs>
+        <isCitationEnabled>false</isCitationEnabled>
+        <primaryModel>sfdc_ai__DefaultVertexAIGemini25Flash001</primaryModel>
+        <status>Published</status>
+        <versionIdentifier>AdrY7/O+aGBHYNanrnajoLdu6OdOZgX2ox/7zdQBFOQ=_1</versionIdentifier>
+    </templateVersions>
+    <type>einstein_gpt__flex</type>
+    <visibility>Global</visibility>
+</GenAiPromptTemplate>

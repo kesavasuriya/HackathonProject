@@ -1,0 +1,15 @@
+{
+  "required" : [ "financialAccountId" ],
+  "unevaluatedProperties" : false,
+  "properties" : {
+    "financialAccountId" : {
+      "title" : "financialAccountId",
+      "description" : "Pass financialaccountid from the agent",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : false
+    }
+  },
+  "lightning:type" : "lightning__objectType",
+  "lightning:textIndexed" : true
+}

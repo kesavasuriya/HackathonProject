@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenAiFunction xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>fetch account transation for financial account</description>
+    <developerName>Get_Transaction</developerName>
+    <invocationTarget>FinancialAccountTransactionController</invocationTarget>
+    <invocationTargetType>apex</invocationTargetType>
+    <isConfirmationRequired>false</isConfirmationRequired>
+    <isIncludeInProgressIndicator>false</isIncludeInProgressIndicator>
+    <localDeveloperName>Get_Transaction</localDeveloperName>
+    <masterLabel>Get Transaction</masterLabel>
+</GenAiFunction>
